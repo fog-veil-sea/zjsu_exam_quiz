@@ -1,0 +1,16 @@
+{
+  "name": "期末刷题通 · 马原+金融云同步版",
+  "short_name": "期末刷题通",
+  "description": "浙江工商大学期末刷题（马原500题 + 金融学题库与翻卡），支持离线秒开与 GitHub Gist 多端自动同步",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#1677FF",
+  "background_color": "#F4F7FC",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
